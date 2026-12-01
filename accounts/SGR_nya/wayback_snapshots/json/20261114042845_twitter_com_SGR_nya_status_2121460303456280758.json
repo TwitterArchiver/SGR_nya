@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2121203451636191263",
+    "created_at": "2026-11-14T04:28:45.000Z",
+    "display_text_range": [
+      17,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T05:28:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121460303456280758"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "866092386694217728",
+          "start": 0,
+          "username": "dungeon_lab_toy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121460303456280758",
+    "in_reply_to_user_id": "866092386694217728",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121203451636191263",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dungeon_lab_toy 已经在各大群看到你了.jpg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1283,
+        "media_key": "3_2121203443058802688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXAHSvfbAAA7eV-.jpg",
+        "width": 1086
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2121203451636191263",
+        "created_at": "2026-11-14T04:28:45.000Z",
+        "display_text_range": [
+          17,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T05:28:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121460303456280758"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "866092386694217728",
+              "start": 0,
+              "username": "dungeon_lab_toy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121460303456280758",
+        "in_reply_to_user_id": "866092386694217728",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121203451636191263",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dungeon_lab_toy 已经在各大群看到你了.jpg"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121203443058802688"
+          ]
+        },
+        "author_id": "866092386694217728",
+        "conversation_id": "2121203451636191263",
+        "created_at": "2026-11-13T11:28:07.000Z",
+        "display_text_range": [
+          0,
+          115
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:28:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121203451636191263"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 109,
+              "start": 106,
+              "tag": "郊狼"
+            },
+            {
+              "end": 115,
+              "start": 110,
+              "tag": "成人玩具"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/K4PYWvRoRf",
+              "end": 139,
+              "expanded_url": "https://x.com/dungeon_lab_toy/status/2121203451636191263/photo/1",
+              "media_key": "3_2121203443058802688",
+              "start": 116,
+              "url": "https://t.co/K4PYWvRoRf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121203451636191263",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121203443058802688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 98,
+          "impression_count": 63290,
+          "like_count": 725,
+          "quote_count": 7,
+          "reply_count": 49,
+          "retweet_count": 49
+        },
+        "reply_settings": "everyone",
+        "text": "我们正在招聘一位新高管：\n\n要求：亚裔男性；\n身高约5英寸7英寸；\n斯坦福大学M♂aster认证；\n有成♂人玩具相关行业经验；\n对黑色皮♂革制品有一定偏好；\n擅长让用户尖♂叫；\n\n有上市公司CEO工作经历优先。\n#郊狼 #成人玩具 https://t.co/K4PYWvRoRf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "赫克 VIII-卫星12-无限创造",
+        "most_recent_tweet_id": "2121460303456280758",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63587,
+          "following_count": 2083,
+          "like_count": 56024,
+          "listed_count": 4,
+          "media_count": 477,
+          "tweet_count": 957
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-05-21T00:44:51.000Z",
+        "description": "Realise your wildest fantasies \nContact Email：service@dungeon-lab.com\nDiscord ID:dglab",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dungeon-lab.com",
+                "end": 23,
+                "expanded_url": "http://dungeon-lab.com",
+                "start": 0,
+                "url": "https://t.co/iTHP4GDTo1"
+              }
+            ]
+          }
+        },
+        "id": "866092386694217728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121455966097174985",
+        "name": "DG-LAB 地牢实验室",
+        "pinned_tweet_id": "2032396202789220601",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/866092386694217728/1755671590",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1271694986044518403/z3pTfOsh_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 34435,
+          "following_count": 167,
+          "like_count": 630,
+          "listed_count": 47,
+          "media_count": 73,
+          "tweet_count": 754
+        },
+        "url": "https://t.co/iTHP4GDTo1",
+        "username": "dungeon_lab_toy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

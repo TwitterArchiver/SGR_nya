@@ -1,0 +1,195 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974596752842752",
+          "name": "Services"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10026378521",
+          "name": "Google "
+        }
+      },
+      {
+        "domain": {
+          "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+          "id": "48",
+          "name": "Product"
+        },
+        "entity": {
+          "id": "1395474411180892160",
+          "name": "Google brand conversation"
+        }
+      }
+    ],
+    "conversation_id": "2125480668742422786",
+    "created_at": "2026-11-25T06:44:15.000Z",
+    "display_text_range": [
+      0,
+      110
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T07:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2125480668742422786"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2125480668742422786",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {},
+      "text": "你知道的，google是我的兄弟，我们曾并肩作战击败过许多对手。在 gemini2.5pro的至暗时刻，我也是谷歌的忠实用户，我从来没有说过 美国豆包的嘲讽话语，更没有把gemini p 到豆包上。gemini neon 简直强得不可思议，我认为我们能够轻而易举地产生十分美妙的美拉德反应。有时候作出决定很简单，经过许多个日夜的思考，我决定把天赋带到谷歌。我已经迫不及待使用 gemini neon了。至于开放人工智能、安思罗匹克、深度求索、月之暗面、Z➗、千问、腾讯混元、最小最大、小米MiMO、米斯特拉尔、缪斯·斯帕克、面壁智能、阶跃星辰，我祝他们一切顺利。"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "你知道的，google是我的兄弟，我们曾并肩作战击败过许多对手。在 gemini2.5pro的至暗时刻，我也是谷歌的忠实用户，我从来没有说过 美国豆包的嘲讽话语，更没有把gemini p 到豆包上。gemini neon"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          }
+        ],
+        "conversation_id": "2125480668742422786",
+        "created_at": "2026-11-25T06:44:15.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T07:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125480668742422786"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125480668742422786",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "你知道的，google是我的兄弟，我们曾并肩作战击败过许多对手。在 gemini2.5pro的至暗时刻，我也是谷歌的忠实用户，我从来没有说过 美国豆包的嘲讽话语，更没有把gemini p 到豆包上。gemini neon 简直强得不可思议，我认为我们能够轻而易举地产生十分美妙的美拉德反应。有时候作出决定很简单，经过许多个日夜的思考，我决定把天赋带到谷歌。我已经迫不及待使用 gemini neon了。至于开放人工智能、安思罗匹克、深度求索、月之暗面、Z➗、千问、腾讯混元、最小最大、小米MiMO、米斯特拉尔、缪斯·斯帕克、面壁智能、阶跃星辰，我祝他们一切顺利。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你知道的，google是我的兄弟，我们曾并肩作战击败过许多对手。在 gemini2.5pro的至暗时刻，我也是谷歌的忠实用户，我从来没有说过 美国豆包的嘲讽话语，更没有把gemini p 到豆包上。gemini neon"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "赫克 VIII-卫星12-无限创造",
+        "most_recent_tweet_id": "2125480668742422786",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63513,
+          "following_count": 2082,
+          "like_count": 56251,
+          "listed_count": 4,
+          "media_count": 480,
+          "tweet_count": 969
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

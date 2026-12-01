@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2118271559035171070",
+    "created_at": "2026-11-06T08:54:16.000Z",
+    "display_text_range": [
+      12,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T09:54:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118628017379651632"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1513738911251460096",
+          "start": 0,
+          "username": "AConwayMk9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118628017379651632",
+    "in_reply_to_user_id": "1513738911251460096",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118353743817347393",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AConwayMk9 是嘟"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2118271559035171070",
+        "created_at": "2026-11-06T08:54:16.000Z",
+        "display_text_range": [
+          12,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T09:54:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118628017379651632"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1513738911251460096",
+              "start": 0,
+              "username": "AConwayMk9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118628017379651632",
+        "in_reply_to_user_id": "1513738911251460096",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118353743817347393",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AConwayMk9 是嘟"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1513738911251460096",
+        "conversation_id": "2118271559035171070",
+        "created_at": "2026-11-05T14:44:24.000Z",
+        "display_text_range": [
+          9,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:44:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118353743817347393"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1130781616274468864",
+              "start": 0,
+              "username": "SGR_nya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118353743817347393",
+        "in_reply_to_user_id": "1130781616274468864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 142,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118271559035171070",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SGR_nya 右边是13mini嘛😮"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngDQbn"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2118628017379651632",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63568,
+          "following_count": 2083,
+          "like_count": 56094,
+          "listed_count": 4,
+          "media_count": 475,
+          "tweet_count": 949
+        },
+        "url": "https://t.co/yQ32ngDQbn",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-12T04:41:16.000Z",
+        "description": "🇨🇳🇬🇧/WRD/Broken Arrow/GuP/Battleships/Revue Starlight Arcan∀rcadiA/Gakumas/GFL\nWITHOUT ANY FKING POLITICS",
+        "id": "1513738911251460096",
+        "is_identity_verified": false,
+        "location": "Plunjing Valley",
+        "most_recent_tweet_id": "2118440484049912161",
+        "name": "Alice Conway",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1513738911251460096/1753836497",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1734591300798689280/OeUevZxF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 80,
+          "following_count": 931,
+          "like_count": 27042,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 10866
+        },
+        "url": "",
+        "username": "AConwayMk9",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

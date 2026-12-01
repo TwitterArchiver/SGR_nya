@@ -1,0 +1,456 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2117161286077239435",
+    "created_at": "2026-11-03T05:40:37.000Z",
+    "display_text_range": [
+      66,
+      68
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T06:40:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117492122882658663"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1659423724058349569",
+          "start": 0,
+          "username": "Frozen_crown_"
+        },
+        {
+          "end": 26,
+          "id": "1535824869556129792",
+          "start": 15,
+          "username": "WenXin6982"
+        },
+        {
+          "end": 37,
+          "id": "1738853924445024256",
+          "start": 27,
+          "username": "vvloveY_J"
+        },
+        {
+          "end": 49,
+          "id": "1826858814710448130",
+          "start": 38,
+          "username": "gown267188"
+        },
+        {
+          "end": 65,
+          "id": "1918274202580467713",
+          "start": 50,
+          "username": "CyberKanjousen"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117492122882658663",
+    "in_reply_to_user_id": "1659423724058349569",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117491681675382842",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Frozen_crown_ @WenXin6982 @vvloveY_J @gown267188 @CyberKanjousen 乐了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2117161286077239435",
+        "created_at": "2026-11-03T05:40:37.000Z",
+        "display_text_range": [
+          66,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:40:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117492122882658663"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1659423724058349569",
+              "start": 0,
+              "username": "Frozen_crown_"
+            },
+            {
+              "end": 26,
+              "id": "1535824869556129792",
+              "start": 15,
+              "username": "WenXin6982"
+            },
+            {
+              "end": 37,
+              "id": "1738853924445024256",
+              "start": 27,
+              "username": "vvloveY_J"
+            },
+            {
+              "end": 49,
+              "id": "1826858814710448130",
+              "start": 38,
+              "username": "gown267188"
+            },
+            {
+              "end": 65,
+              "id": "1918274202580467713",
+              "start": 50,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117492122882658663",
+        "in_reply_to_user_id": "1659423724058349569",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117491681675382842",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Frozen_crown_ @WenXin6982 @vvloveY_J @gown267188 @CyberKanjousen 乐了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1659423724058349569",
+        "conversation_id": "2117161286077239435",
+        "created_at": "2026-11-03T05:38:52.000Z",
+        "display_text_range": [
+          60,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T06:38:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117491681675382842"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1130781616274468864",
+              "start": 0,
+              "username": "SGR_nya"
+            },
+            {
+              "end": 20,
+              "id": "1535824869556129792",
+              "start": 9,
+              "username": "WenXin6982"
+            },
+            {
+              "end": 31,
+              "id": "1738853924445024256",
+              "start": 21,
+              "username": "vvloveY_J"
+            },
+            {
+              "end": 43,
+              "id": "1826858814710448130",
+              "start": 32,
+              "username": "gown267188"
+            },
+            {
+              "end": 59,
+              "id": "1918274202580467713",
+              "start": 44,
+              "username": "CyberKanjousen"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117491681675382842",
+        "in_reply_to_user_id": "1130781616274468864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117488929956045199",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@SGR_nya @WenXin6982 @vvloveY_J @gown267188 @CyberKanjousen 这是真的 你可以看我的帖子 真的魔人 连C语言都不会的东西装啥"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngDQbn"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2117492122882658663",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63580,
+          "following_count": 2081,
+          "like_count": 56049,
+          "listed_count": 4,
+          "media_count": 472,
+          "tweet_count": 973
+        },
+        "url": "https://t.co/yQ32ngDQbn",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-19T05:00:58.000Z",
+        "description": "后知后觉后我才反应\n感谢你是我的曾经(๑• . •๑)",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "91.com",
+                "end": 23,
+                "expanded_url": "http://91.com",
+                "start": 0,
+                "url": "https://t.co/EjVrrB2tOR"
+              }
+            ]
+          }
+        },
+        "id": "1659423724058349569",
+        "is_identity_verified": false,
+        "location": "0.91km",
+        "most_recent_tweet_id": "2117492138107953540",
+        "name": "AAA小米粥电竞店长新津暴徒孙笑川酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659423724058349569/1788065738",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079413224278278144/-vD5pHn3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 39,
+          "following_count": 126,
+          "like_count": 1106,
+          "listed_count": 0,
+          "media_count": 140,
+          "tweet_count": 1968
+        },
+        "url": "https://t.co/EjVrrB2tOR",
+        "username": "Frozen_crown_",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-12T03:22:54.000Z",
+        "description": "人生有梦，各自精彩。",
+        "id": "1535824869556129792",
+        "is_identity_verified": false,
+        "location": "浙江省杭州市",
+        "most_recent_tweet_id": "2117487975861023185",
+        "name": "莺歌海的柠檬茶",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1535824869556129792/1751915259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2012854810387599362/i_3g4TTD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 9,
+          "like_count": 116,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 98
+        },
+        "url": "",
+        "username": "WenXin6982",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-24T09:28:21.000Z",
+        "description": "钱塘江上潮信来",
+        "id": "1738853924445024256",
+        "is_identity_verified": false,
+        "location": "郑州",
+        "most_recent_tweet_id": "2117486356637307374",
+        "name": "微微y",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1738853924445024256/1703819033",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1740569857777668096/OMCQkw5m_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 6,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 53
+        },
+        "url": "",
+        "username": "vvloveY_J",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-23T05:47:52.000Z",
+        "description": "",
+        "id": "1826858814710448130",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117338644499587384",
+        "name": "高玩",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1826858878711291904/HioxIQ54_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2,
+          "following_count": 208,
+          "like_count": 370,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 346
+        },
+        "url": "",
+        "username": "gown267188",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 猫猫\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 51,
+                "start": 36,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 86,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 63,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 114,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 91,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2117486176768581999",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2061036992599925240",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24738,
+          "following_count": 910,
+          "like_count": 38893,
+          "listed_count": 38,
+          "media_count": 3907,
+          "tweet_count": 15618
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

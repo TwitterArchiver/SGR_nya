@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2113548911852101927",
+    "created_at": "2026-10-23T08:31:43.000Z",
+    "display_text_range": [
+      0,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T09:31:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2113548911852101927"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sgr_nya/status…",
+          "end": 67,
+          "expanded_url": "https://twitter.com/sgr_nya/status/2113508673389781254",
+          "start": 44,
+          "url": "https://t.co/GOEDhidhXr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113548911852101927",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113508673389781254",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "折痕也没有网上说那么不堪，至少你截图是看不出来的（）\n以及现在app适配情况真的很雷霆 https://t.co/GOEDhidhXr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113508667870076928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSw74Ia4AAfypE.jpg",
+        "width": 1536
+      },
+      {
+        "height": 737,
+        "media_key": "3_2113508667933040640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVSw74XboAA_QvQ.jpg",
+        "width": 505
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2113548911852101927",
+        "created_at": "2026-10-23T08:31:43.000Z",
+        "display_text_range": [
+          0,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T09:31:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113548911852101927"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sgr_nya/status…",
+              "end": 67,
+              "expanded_url": "https://twitter.com/sgr_nya/status/2113508673389781254",
+              "start": 44,
+              "url": "https://t.co/GOEDhidhXr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113548911852101927",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113508673389781254",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "折痕也没有网上说那么不堪，至少你截图是看不出来的（）\n以及现在app适配情况真的很雷霆 https://t.co/GOEDhidhXr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113508667870076928",
+            "3_2113508667933040640"
+          ]
+        },
+        "author_id": "1130781616274468864",
+        "conversation_id": "2113508673389781254",
+        "created_at": "2026-10-23T05:51:49.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T06:51:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113508673389781254"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yYcflvWogV",
+              "end": 23,
+              "expanded_url": "https://x.com/SGR_nya/status/2113508673389781254/photo/1",
+              "media_key": "3_2113508667870076928",
+              "start": 0,
+              "url": "https://t.co/yYcflvWogV"
+            },
+            {
+              "display_url": "pic.x.com/yYcflvWogV",
+              "end": 23,
+              "expanded_url": "https://x.com/SGR_nya/status/2113508673389781254/photo/1",
+              "media_key": "3_2113508667933040640",
+              "start": 0,
+              "url": "https://t.co/yYcflvWogV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113508673389781254",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2113508667870076928"
+          },
+          {
+            "media_key": "3_2113508667933040640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 776,
+          "like_count": 29,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/yYcflvWogV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2113548911852101927",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63579,
+          "following_count": 2079,
+          "like_count": 55938,
+          "listed_count": 4,
+          "media_count": 471,
+          "tweet_count": 955
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

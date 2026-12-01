@@ -1,0 +1,445 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2126226728544829441",
+        "3_2126226728502923264",
+        "3_2126226728536477696",
+        "3_2126226728536428544"
+      ]
+    },
+    "author_id": "1130781616274468864",
+    "conversation_id": "2126226733284364385",
+    "created_at": "2026-11-27T08:08:51.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T09:08:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126226733284364385"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/yyc4V9Cl1I",
+          "end": 35,
+          "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/1",
+          "media_key": "3_2126226728544829441",
+          "start": 12,
+          "url": "https://t.co/yyc4V9Cl1I"
+        },
+        {
+          "display_url": "pic.x.com/yyc4V9Cl1I",
+          "end": 35,
+          "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/2",
+          "media_key": "3_2126226728502923264",
+          "start": 12,
+          "url": "https://t.co/yyc4V9Cl1I"
+        },
+        {
+          "display_url": "pic.x.com/yyc4V9Cl1I",
+          "end": 35,
+          "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/3",
+          "media_key": "3_2126226728536477696",
+          "start": 12,
+          "url": "https://t.co/yyc4V9Cl1I"
+        },
+        {
+          "display_url": "pic.x.com/yyc4V9Cl1I",
+          "end": 35,
+          "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/4",
+          "media_key": "3_2126226728536428544",
+          "start": 12,
+          "url": "https://t.co/yyc4V9Cl1I"
+        },
+        {
+          "display_url": "x.com/miomm0766/stat…",
+          "end": 59,
+          "expanded_url": "https://twitter.com/miomm0766/status/2125933766908481572",
+          "start": 36,
+          "url": "https://t.co/HHf5MXYmIG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126226733284364385",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2126226728544829441"
+      },
+      {
+        "media_key": "3_2126226728502923264"
+      },
+      {
+        "media_key": "3_2126226728536477696"
+      },
+      {
+        "media_key": "3_2126226728536428544"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125933766908481572",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "沿着这个设定补了几张（ https://t.co/yyc4V9Cl1I https://t.co/HHf5MXYmIG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1534,
+        "media_key": "3_2126226728544829441",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHf8cLbAAEEAR_.jpg",
+        "width": 1025
+      },
+      {
+        "height": 920,
+        "media_key": "3_2126226728502923264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHf8cBbkAAE4Df.jpg",
+        "width": 615
+      },
+      {
+        "height": 1534,
+        "media_key": "3_2126226728536477696",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHf8cJbkAA3hQw.jpg",
+        "width": 1025
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2126226728536428544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHf8cJa0AAVHHT.jpg",
+        "width": 1024
+      },
+      {
+        "height": 1272,
+        "media_key": "3_2125933737045360640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVeFybgAA8S-_.jpg",
+        "width": 850
+      },
+      {
+        "height": 1275,
+        "media_key": "3_2125933745031270400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVejia0AApxZy.jpg",
+        "width": 850
+      },
+      {
+        "height": 1275,
+        "media_key": "3_2125933752182550528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVe-LasAA73uA.jpg",
+        "width": 850
+      },
+      {
+        "height": 1080,
+        "media_key": "3_2125933759602302976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYDVfZ0bIAA-vp0.jpg",
+        "width": 806
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126226728544829441",
+            "3_2126226728502923264",
+            "3_2126226728536477696",
+            "3_2126226728536428544"
+          ]
+        },
+        "author_id": "1130781616274468864",
+        "conversation_id": "2126226733284364385",
+        "created_at": "2026-11-27T08:08:51.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T09:08:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126226733284364385"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yyc4V9Cl1I",
+              "end": 35,
+              "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/1",
+              "media_key": "3_2126226728544829441",
+              "start": 12,
+              "url": "https://t.co/yyc4V9Cl1I"
+            },
+            {
+              "display_url": "pic.x.com/yyc4V9Cl1I",
+              "end": 35,
+              "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/2",
+              "media_key": "3_2126226728502923264",
+              "start": 12,
+              "url": "https://t.co/yyc4V9Cl1I"
+            },
+            {
+              "display_url": "pic.x.com/yyc4V9Cl1I",
+              "end": 35,
+              "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/3",
+              "media_key": "3_2126226728536477696",
+              "start": 12,
+              "url": "https://t.co/yyc4V9Cl1I"
+            },
+            {
+              "display_url": "pic.x.com/yyc4V9Cl1I",
+              "end": 35,
+              "expanded_url": "https://x.com/SGR_nya/status/2126226733284364385/photo/4",
+              "media_key": "3_2126226728536428544",
+              "start": 12,
+              "url": "https://t.co/yyc4V9Cl1I"
+            },
+            {
+              "display_url": "x.com/miomm0766/stat…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/miomm0766/status/2125933766908481572",
+              "start": 36,
+              "url": "https://t.co/HHf5MXYmIG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126226733284364385",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126226728544829441"
+          },
+          {
+            "media_key": "3_2126226728502923264"
+          },
+          {
+            "media_key": "3_2126226728536477696"
+          },
+          {
+            "media_key": "3_2126226728536428544"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125933766908481572",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "沿着这个设定补了几张（ https://t.co/yyc4V9Cl1I https://t.co/HHf5MXYmIG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125933737045360640",
+            "3_2125933745031270400",
+            "3_2125933752182550528",
+            "3_2125933759602302976"
+          ]
+        },
+        "author_id": "2093421878383947776",
+        "conversation_id": "2125933766908481572",
+        "created_at": "2026-11-26T12:44:42.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T13:44:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125933766908481572"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/1",
+              "media_key": "3_2125933737045360640",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            },
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/2",
+              "media_key": "3_2125933745031270400",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            },
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/3",
+              "media_key": "3_2125933752182550528",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            },
+            {
+              "display_url": "pic.x.com/I5T1YCE6r1",
+              "end": 29,
+              "expanded_url": "https://x.com/miomm0766/status/2125933766908481572/photo/4",
+              "media_key": "3_2125933759602302976",
+              "start": 6,
+              "url": "https://t.co/I5T1YCE6r1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125933766908481572",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125933737045360640"
+          },
+          {
+            "media_key": "3_2125933745031270400"
+          },
+          {
+            "media_key": "3_2125933752182550528"
+          },
+          {
+            "media_key": "3_2125933759602302976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 507,
+          "impression_count": 138833,
+          "like_count": 2648,
+          "quote_count": 5,
+          "reply_count": 57,
+          "retweet_count": 149
+        },
+        "reply_settings": "everyone",
+        "text": "不管什么样 https://t.co/I5T1YCE6r1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "赫克 VIII-卫星12-无限创造",
+        "most_recent_tweet_id": "2126226733284364385",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63531,
+          "following_count": 2082,
+          "like_count": 56278,
+          "listed_count": 4,
+          "media_count": 482,
+          "tweet_count": 970
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-28T19:36:24.000Z",
+        "description": "一个纯正的乐子人，ai 金融科技爱好者🤣\n\n严肃地不正经，持续更新",
+        "id": "2093421878383947776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126226705836871696",
+        "name": "mio",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2093421878383947776/1791717054",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093422616371757056/0DRLT-gA_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11681,
+          "following_count": 7969,
+          "like_count": 50530,
+          "listed_count": 18,
+          "media_count": 905,
+          "tweet_count": 36977
+        },
+        "url": "",
+        "username": "miomm0766",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

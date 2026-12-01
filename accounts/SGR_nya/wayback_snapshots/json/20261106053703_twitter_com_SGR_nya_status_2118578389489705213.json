@@ -1,0 +1,175 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118578380119674880"
+      ]
+    },
+    "author_id": "1130781616274468864",
+    "conversation_id": "2118578389489705213",
+    "created_at": "2026-11-06T05:37:03.000Z",
+    "display_text_range": [
+      0,
+      143
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T06:37:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118578389489705213"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/Tycyd6V22S",
+          "end": 167,
+          "expanded_url": "https://x.com/SGR_nya/status/2118578389489705213/photo/1",
+          "media_key": "3_2118578380119674880",
+          "start": 144,
+          "url": "https://t.co/Tycyd6V22S"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118578389489705213",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118578380119674880"
+      }
+    ],
+    "note_tweet": {
+      "entities": {},
+      "text": "我真的觉得国内这帮做女装的退货率高不是无辜的 纯自找的\n商品图是精致的 到手是皱巴巴的 码数是用脚填的 价格是高昂的 材质是廉价合成纤维的 版型是不知道按哪个星球外星人体型设计的\n然后 还要反手哭诉自己退货率高\n当你等了小半个月集运拿到快递 看到一坨皱巴巴的材质巨烂的和图片严重不符的布 就问你生气不生气"
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "我真的觉得国内这帮做女装的退货率高不是无辜的 纯自找的\n商品图是精致的 到手是皱巴巴的 码数是用脚填的 价格是高昂的 材质是廉价合成纤维的 版型是不知道按哪个星球外星人体型设计的\n然后 还要反手哭诉自己退货率高\n当你等了小半个月集运拿到快递 看到一坨皱巴巴的材质巨烂的和图片严重不符的布 https://t.co/Tycyd6V22S"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2915,
+        "media_key": "3_2118578380119674880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWazz9_bEAAAIY5.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118578380119674880"
+          ]
+        },
+        "author_id": "1130781616274468864",
+        "conversation_id": "2118578389489705213",
+        "created_at": "2026-11-06T05:37:03.000Z",
+        "display_text_range": [
+          0,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T06:37:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118578389489705213"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Tycyd6V22S",
+              "end": 167,
+              "expanded_url": "https://x.com/SGR_nya/status/2118578389489705213/photo/1",
+              "media_key": "3_2118578380119674880",
+              "start": 144,
+              "url": "https://t.co/Tycyd6V22S"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118578389489705213",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118578380119674880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "我真的觉得国内这帮做女装的退货率高不是无辜的 纯自找的\n商品图是精致的 到手是皱巴巴的 码数是用脚填的 价格是高昂的 材质是廉价合成纤维的 版型是不知道按哪个星球外星人体型设计的\n然后 还要反手哭诉自己退货率高\n当你等了小半个月集运拿到快递 看到一坨皱巴巴的材质巨烂的和图片严重不符的布 就问你生气不生气"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我真的觉得国内这帮做女装的退货率高不是无辜的 纯自找的\n商品图是精致的 到手是皱巴巴的 码数是用脚填的 价格是高昂的 材质是廉价合成纤维的 版型是不知道按哪个星球外星人体型设计的\n然后 还要反手哭诉自己退货率高\n当你等了小半个月集运拿到快递 看到一坨皱巴巴的材质巨烂的和图片严重不符的布 https://t.co/Tycyd6V22S"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngDQbn"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2118578389489705213",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63567,
+          "following_count": 2083,
+          "like_count": 56096,
+          "listed_count": 4,
+          "media_count": 475,
+          "tweet_count": 948
+        },
+        "url": "https://t.co/yQ32ngDQbn",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

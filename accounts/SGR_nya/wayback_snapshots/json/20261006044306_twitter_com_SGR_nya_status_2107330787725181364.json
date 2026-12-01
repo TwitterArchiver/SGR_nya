@@ -1,0 +1,235 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2107319989833502797",
+    "created_at": "2026-10-06T04:43:06.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T05:43:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107330787725181364"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1240256590717972486",
+          "start": 0,
+          "username": "LongtailAE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107330787725181364",
+    "in_reply_to_user_id": "1240256590717972486",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107330260132151773",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@LongtailAE 把我上市！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2107319989833502797",
+        "created_at": "2026-10-06T04:43:06.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T05:43:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107330787725181364"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1240256590717972486",
+              "start": 0,
+              "username": "LongtailAE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107330787725181364",
+        "in_reply_to_user_id": "1240256590717972486",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107330260132151773",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@LongtailAE 把我上市！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1240256590717972486",
+        "conversation_id": "2107319989833502797",
+        "created_at": "2026-10-06T04:41:00.000Z",
+        "display_text_range": [
+          9,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T05:41:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107330260132151773"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1130781616274468864",
+              "start": 0,
+              "username": "SGR_nya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107330260132151773",
+        "in_reply_to_user_id": "1130781616274468864",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107319989833502797",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@SGR_nya What’s your mission in Shanghai"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "小小猫咪@⠕ 小猫咪@⠗ 中猫咪@⠊ 大猫咪@ ⠓ 超大猫咪@ ⠎ 巨大猫咪@ ⠁ ultra猫咪@⠝（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2107330787725181364",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1762429259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63516,
+          "following_count": 2081,
+          "like_count": 55647,
+          "listed_count": 4,
+          "media_count": 468,
+          "tweet_count": 934
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-18T12:40:00.000Z",
+        "description": "Longtail.A.E and Demitail.A.E the Cyberneko(s) ₍˄·͈༝·͈˄*₎◞ ̑̑ EN(Primary), 简体中文, 繁體中文; Politically related prohibited.",
+        "id": "1240256590717972486",
+        "is_identity_verified": false,
+        "location": "Selympha Eralbrun",
+        "most_recent_tweet_id": "2107330260132151773",
+        "name": "Longtail Amethyst Eralbrunia",
+        "pinned_tweet_id": "2045407148017172924",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1240256590717972486/1643631944",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2019093534654230533/ERhsDcTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 193,
+          "like_count": 6741,
+          "listed_count": 1,
+          "media_count": 831,
+          "tweet_count": 3299
+        },
+        "url": "",
+        "username": "LongtailAE",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

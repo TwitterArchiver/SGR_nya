@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2117520269149606114",
+    "created_at": "2026-11-04T04:13:14.000Z",
+    "display_text_range": [
+      11,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T05:13:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117832518946980263"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "111052252",
+          "start": 0,
+          "username": "1ittlecup"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117832518946980263",
+    "in_reply_to_user_id": "111052252",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117520269149606114",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1ittlecup 池袋西专用输入法"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 25200,
+        "height": 1280,
+        "media_key": "13_2117520241446281216",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2117520241446281216/img/ahsgd37tJNCtn2ed.jpg",
+        "public_metrics": {
+          "view_count": 37329
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117520241446281216/vid/avc1/320x568/0KPTNTJARbsL3Pio.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117520241446281216/vid/avc1/480x852/4PUu_GlfZ5P0w5-e.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2117520241446281216/vid/avc1/720x1280/8Dnr6Yrr7o94BHRH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2117520241446281216/pl/Zf3z7tVlXbCOXhsk.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2117520269149606114",
+        "created_at": "2026-11-04T04:13:14.000Z",
+        "display_text_range": [
+          11,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T05:13:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117832518946980263"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "111052252",
+              "start": 0,
+              "username": "1ittlecup"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117832518946980263",
+        "in_reply_to_user_id": "111052252",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117520269149606114",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1ittlecup 池袋西专用输入法"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2117520241446281216"
+          ]
+        },
+        "author_id": "111052252",
+        "conversation_id": "2117520269149606114",
+        "created_at": "2026-11-03T07:32:28.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T08:32:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117520269149606114"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "玛嗒玛嗒，更适合中国宝宝的日语输入法：拼音直接出日文汉字并标好读音，英语直接出片假名，长按动词换变形和敬语。约 13 万词离线内置。",
+              "display_url": "madamada.catchingnow.com",
+              "end": 137,
+              "expanded_url": "https://madamada.catchingnow.com",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2117520275768242176/_OzHwjng?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117520275768242176/_OzHwjng?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 114,
+              "status": 200,
+              "title": "玛嗒玛嗒输入法：会拼音就能打日语",
+              "unwound_url": "https://madamada.catchingnow.com",
+              "url": "https://t.co/X31icJfD2H"
+            },
+            {
+              "display_url": "pic.x.com/hQoYafKmeP",
+              "end": 161,
+              "expanded_url": "https://x.com/1ittlecup/status/2117520269149606114/video/1",
+              "media_key": "13_2117520241446281216",
+              "start": 138,
+              "url": "https://t.co/hQoYafKmeP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117520269149606114",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2117520241446281216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 815,
+          "impression_count": 165240,
+          "like_count": 1158,
+          "quote_count": 62,
+          "reply_count": 85,
+          "retweet_count": 135
+        },
+        "reply_settings": "everyone",
+        "text": "新 App：玛嗒玛嗒输入法\n\n打拼音出日语汉字，打英语出片假名，长按动词、形容词变形。\n汉字带假名读音，片假名带英文原词。\n\n边打边学，拼音和英语打的词自动汇聚成单词本，假名打过后自动标记学会。\n\n用玛嗒玛嗒，日语ペラペラ！\n\nhttps://t.co/X31icJfD2H https://t.co/hQoYafKmeP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngDQbn"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2117832518946980263",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63580,
+          "following_count": 2084,
+          "like_count": 56054,
+          "listed_count": 4,
+          "media_count": 473,
+          "tweet_count": 942
+        },
+        "url": "https://t.co/yQ32ngDQbn",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-02-03T17:07:06.000Z",
+        "description": "独立开发者，力量举入门菜鸟，困在岸上的邮轮迷。\n最近的新 App 是 AndroMeld，让你的 Android 和 Mac 合二为一，欢迎 Mac App Store 下载试玩。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "andromeld.catchingnow.com",
+                "end": 23,
+                "expanded_url": "https://andromeld.catchingnow.com",
+                "start": 0,
+                "url": "https://t.co/byXlFkbrrf"
+              }
+            ]
+          }
+        },
+        "id": "111052252",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117677162920841241",
+        "name": "10202be9",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/111052252/1611042514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1379552390047657986/X3U1lZjQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6407,
+          "following_count": 868,
+          "like_count": 14501,
+          "listed_count": 76,
+          "media_count": 420,
+          "tweet_count": 5164
+        },
+        "url": "https://t.co/byXlFkbrrf",
+        "username": "1ittlecup",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

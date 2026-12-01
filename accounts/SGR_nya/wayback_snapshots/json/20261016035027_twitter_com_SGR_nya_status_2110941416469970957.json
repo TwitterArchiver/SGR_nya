@@ -1,0 +1,255 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2110941416469970957",
+    "created_at": "2026-10-16T03:50:27.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-16T04:50:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2110941416469970957"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/un_nerv/status…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/un_nerv/status/2110941011862249808",
+          "start": 2,
+          "url": "https://t.co/7RymL79Sgc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110941416469970957",
+    "lang": "art",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110941011862249808",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "😠 https://t.co/7RymL79Sgc"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2110941416469970957",
+        "created_at": "2026-10-16T03:50:27.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T04:50:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110941416469970957"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/un_nerv/status…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/un_nerv/status/2110941011862249808",
+              "start": 2,
+              "url": "https://t.co/7RymL79Sgc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110941416469970957",
+        "lang": "art",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110941011862249808",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "😠 https://t.co/7RymL79Sgc"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "116548789",
+        "conversation_id": "2110941011862249808",
+        "created_at": "2026-10-16T03:48:51.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-16T04:48:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110941011862249808"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110941011862249808",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 197,
+          "impression_count": 214043,
+          "like_count": 6512,
+          "quote_count": 1151,
+          "reply_count": 0,
+          "retweet_count": 9829
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "【緊急地震速報 キャンセル報 2026年10月16日 12:48】\n先ほどの緊急地震速報はキャンセル（取り消し）されました"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "小小猫咪@⠕ 小猫咪@⠗ 中猫咪@⠊ 大猫咪@ ⠓ 超大猫咪@ ⠎ 巨大猫咪@ ⠁ ultra猫咪@⠝（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2110941416469970957",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63560,
+          "following_count": 2083,
+          "like_count": 55765,
+          "listed_count": 5,
+          "media_count": 469,
+          "tweet_count": 945
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2010-02-22T21:35:21.000Z",
+        "description": "U.N.NERV ネルフです。お問い合わせなどは @NERVPR 宛にお願いいたします。 特務機関NERV防災アプリ → https://t.co/87eFK8f5hl Official English Account → @EN_NERV ※本アカウントの名称およびアイコンは、エヴァンゲリオン版権元の許諾に基づき使用しています。",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 32,
+                "start": 25,
+                "username": "NERVPR"
+              },
+              {
+                "end": 120,
+                "start": 112,
+                "username": "EN_NERV"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "nerv.app",
+                "end": 84,
+                "expanded_url": "http://nerv.app",
+                "start": 61,
+                "url": "https://t.co/87eFK8f5hl"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "nerv.app",
+                "end": 23,
+                "expanded_url": "https://nerv.app/",
+                "start": 0,
+                "url": "https://t.co/Sc9oJAvu4d"
+              }
+            ]
+          }
+        },
+        "id": "116548789",
+        "is_identity_verified": false,
+        "location": "第3新東京市",
+        "most_recent_tweet_id": "2110941346718699739",
+        "name": "特務機関NERV",
+        "pinned_tweet_id": "1963955169370034560",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/116548789/1552543467",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1106073272502763520/3_992uWj_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3263283,
+          "following_count": 218,
+          "like_count": 23,
+          "listed_count": 48620,
+          "media_count": 107283,
+          "tweet_count": 385734
+        },
+        "url": "https://t.co/Sc9oJAvu4d",
+        "username": "UN_NERV",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

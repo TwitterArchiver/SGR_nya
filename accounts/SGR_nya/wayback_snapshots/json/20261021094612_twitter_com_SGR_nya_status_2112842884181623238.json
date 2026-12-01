@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2112794943890874810",
+    "created_at": "2026-10-21T09:46:12.000Z",
+    "display_text_range": [
+      25,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T10:46:12.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112842884181623238"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "943424135287283712",
+          "start": 0,
+          "username": "nayuki_leung"
+        },
+        {
+          "end": 24,
+          "id": "786523309580034048",
+          "start": 14,
+          "username": "YuanAshes"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112842884181623238",
+    "in_reply_to_user_id": "943424135287283712",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112824547368214615",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nayuki_leung @YuanAshes 😨"
+  },
+  "errors": [
+    {
+      "detail": "Sorry, you are not authorized to see the Tweet with referenced_tweets.id: [2112824547368214615].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2112824547368214615",
+      "resource_type": "tweet",
+      "section": "includes",
+      "title": "Authorization Error",
+      "type": "https://api.x.com/2/problems/not-authorized-for-resource",
+      "value": "2112824547368214615"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2112794943890874810",
+        "created_at": "2026-10-21T09:46:12.000Z",
+        "display_text_range": [
+          25,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T10:46:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112842884181623238"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "943424135287283712",
+              "start": 0,
+              "username": "nayuki_leung"
+            },
+            {
+              "end": 24,
+              "id": "786523309580034048",
+              "start": 14,
+              "username": "YuanAshes"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112842884181623238",
+        "in_reply_to_user_id": "943424135287283712",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112824547368214615",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nayuki_leung @YuanAshes 😨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2112842884181623238",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63585,
+          "following_count": 2080,
+          "like_count": 55859,
+          "listed_count": 5,
+          "media_count": 470,
+          "tweet_count": 953
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-12-20T10:13:36.000Z",
+        "description": "樽裝咖啡☕🏳️‍🌈 / 1096.44km / 守着安静的沙漠，等待花开 / 也许吧",
+        "id": "943424135287283712",
+        "is_identity_verified": false,
+        "location": "Crossbell",
+        "most_recent_tweet_id": "2063502943547212041",
+        "name": "名雪🌸なゆき",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/943424135287283712/1789867575",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098673609212645376/LalqykBm_normal.jpg",
+        "protected": true,
+        "public_metrics": {
+          "followers_count": 442,
+          "following_count": 551,
+          "like_count": 73777,
+          "listed_count": 5,
+          "media_count": 637,
+          "tweet_count": 32140
+        },
+        "url": "",
+        "username": "nayuki_leung",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-10-13T11:05:45.000Z",
+        "description": "是可爱的女孩。",
+        "id": "786523309580034048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112821841303904464",
+        "name": "北雁沫",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1501567247923691524/t9DlE1lb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 234,
+          "following_count": 210,
+          "like_count": 11748,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 1335
+        },
+        "url": "",
+        "username": "YuanAshes",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

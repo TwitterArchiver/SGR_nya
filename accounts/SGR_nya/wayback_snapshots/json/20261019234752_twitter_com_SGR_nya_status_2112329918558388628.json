@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2111974924029919454",
+    "created_at": "2026-10-19T23:47:52.000Z",
+    "display_text_range": [
+      11,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T00:47:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112329918558388628"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1069599820912910337",
+          "start": 0,
+          "username": "mubeitech"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112329918558388628",
+    "in_reply_to_user_id": "1069599820912910337",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111974924029919454",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mubeitech （伸出剪刀）"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23900,
+        "height": 1284,
+        "media_key": "13_2111744665149964288",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111744665149964288/img/eV_PDH_OS3C4kVOe.jpg",
+        "public_metrics": {
+          "view_count": 950943
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111744665149964288/vid/avc1/538x360/9pL8sMDZ2ftaeVAV.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111744665149964288/vid/avc1/1076x720/apvttdh_0Xwgtbnk.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111744665149964288/vid/avc1/1920x1284/DWUYTm0j-UxCy8PV.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2111744665149964288/vid/avc1/402x270/inDC8Pi7eL7eg1dW.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2111744665149964288/pl/fJ1-hkcr0M2YRUcW.m3u8"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2111974924029919454",
+        "created_at": "2026-10-19T23:47:52.000Z",
+        "display_text_range": [
+          11,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T00:47:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112329918558388628"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1069599820912910337",
+              "start": 0,
+              "username": "mubeitech"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112329918558388628",
+        "in_reply_to_user_id": "1069599820912910337",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111974924029919454",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mubeitech （伸出剪刀）"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2111744665149964288"
+          ],
+          "media_source_tweet_id": [
+            "2111745395747361049"
+          ]
+        },
+        "author_id": "1069599820912910337",
+        "conversation_id": "2111974924029919454",
+        "created_at": "2026-10-19T00:17:15.000Z",
+        "display_text_range": [
+          0,
+          151
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T01:17:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111974924029919454"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/iqP4QGzwok",
+              "end": 1025,
+              "expanded_url": "https://x.com/s2a_systems/status/2111745395747361049/video/1",
+              "media_key": "13_2111744665149964288",
+              "start": 1002,
+              "url": "https://t.co/iqP4QGzwok"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111974924029919454",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2111744665149964288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "x.com/s2a_systems/st…",
+                "end": 1025,
+                "expanded_url": "https://x.com/s2a_systems/status/2111745395747361049/video/1",
+                "start": 1002,
+                "url": "https://t.co/iqP4QGzwok"
+              }
+            ]
+          },
+          "text": "俄军军用卫星太空变轨，贴到了乌军雷达星135米脸上。\n\n135米在地面上，是过个马路的距离。\n在540公里的近地轨道上，这是两颗以每秒7.5公里狂奔的铁疙瘩。\n时速两万七千公里。\n两颗卫星并排飞，只要姿控喷气稍微多喷了0.1秒，两边当场就会撞成一团超高速碎片。\n\n被咬住的这颗，叫 ICEYE-X36。\n芬兰雷达卫星公司造的，挂在美国子公司名下。\n乌克兰在地面上能穿透乌云、大雾和黑夜，盯死俄军装甲部队调动、雷达阵地和防空导弹，靠的全是这家公司的合成孔径雷达（SAR）。\n天上下大雨，光学侦察卫星看不清，它能看清。\n对俄军来说，这就是战场上头顶最扎眼的一只眼。\n\n追上来的这颗，是俄罗斯的宇宙-2612（Kosmos-2612）。\n今年4月从普列谢茨克发射场打上去的军用卫星。\n过去这几天，地面空间跟踪机构看着它连续点火变轨，硬生生追平了轨道倾角，一点点压近距离。\n从几百公里，压到几公里，再压到135米。\n按照目前的轨道推算，它还会继续贴近到45米。\n\n很多人的第一反应是：既然看它不顺眼，为什么不直接把它打下来？\n在太空里，真不能这么干。\n真发一颗反导导弹打爆它，瞬间会炸出成千上万块高速太空碎片。\n近地轨道一乱，不仅对方的卫星要遭殃，俄罗斯自己的通信星、甚至头顶的国际空间站全得被切成筛子。\n这种玉石俱焚的手段，谁都不敢先动手。\n\n所以现代太空对抗，玩的是一种更磨人的手段：非合作式交会对接与近距离操作。\n说人话，就是太空尾随。\n\n贴到135米甚至45米，它不需要开火。\n在这个距离，俄军卫星可以干两件事。\n第一件是信号侦听与定向压制。用小功率电子干扰，直接对着对方的接收天线灌噪声，废掉它的测控或者让雷达回传失真。\n第二件更隐蔽，逼你变轨。\n你怕不怕撞？\n你怕撞，你就得点火机动躲开。\n但卫星在太空里的寿命，本质上就是那一箱推进剂。\n燃料烧完了，姿态稳不住，寿命就提前报废了。\n俄军用一颗耐耗的军用星，贴着逼你做避碰机动，耗的其实是你的在轨寿命。\n\n而且最棘手的地方在于法律和边界。\nICEYE 是商业公司，但它提供的雷达数据直接服务于战区情报。\n直接打，是袭击民用资产；放着不管，地面部队的一举一动全在它眼皮底下。\n俄罗斯就派一颗军星贴身跟着，既不开火，也不离开。\n\n轨道上的灰区对抗，已经不再是科幻小说的设定了。\n当商业卫星深度卷入战场的瞬间，头顶五百公里的深空，就注定没有所谓的世外桃源。 https://t.co/iqP4QGzwok"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 634,
+          "impression_count": 392662,
+          "like_count": 3037,
+          "quote_count": 67,
+          "reply_count": 59,
+          "retweet_count": 730
+        },
+        "reply_settings": "everyone",
+        "text": "俄军军用卫星太空变轨，贴到了乌军雷达星135米脸上。\n\n135米在地面上，是过个马路的距离。\n在540公里的近地轨道上，这是两颗以每秒7.5公里狂奔的铁疙瘩。\n时速两万七千公里。\n两颗卫星并排飞，只要姿控喷气稍微多喷了0.1秒，两边当场就会撞成一团超高速碎片。\n\n被咬住的这颗，叫 ICEYE-X36。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2112329918558388628",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63582,
+          "following_count": 2079,
+          "like_count": 55812,
+          "listed_count": 5,
+          "media_count": 469,
+          "tweet_count": 951
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2018-12-03T14:30:44.000Z",
+        "description": "人类的金色通道：Crypto → AI → Space\n美国政治｜AI 科技｜国际博弈\n独立中文评论 · 原创解读\n观察西方，反思东方，理解文明\nCurated English-source commentary in Chinese",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mubeitech.com",
+                "end": 23,
+                "expanded_url": "https://mubeitech.com/",
+                "start": 0,
+                "url": "https://t.co/LAUa49nfIO"
+              }
+            ]
+          }
+        },
+        "id": "1069599820912910337",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112326911254806654",
+        "name": "墓碑科技",
+        "pinned_tweet_id": "2112229165089100169",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1069599820912910337/1748065167",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072589178802499584/nepXBaUH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73554,
+          "following_count": 4496,
+          "like_count": 11644,
+          "listed_count": 401,
+          "media_count": 14731,
+          "tweet_count": 81992
+        },
+        "url": "https://t.co/LAUa49nfIO",
+        "username": "mubeitech",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

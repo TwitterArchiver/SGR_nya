@@ -1,0 +1,173 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2109622159375323136"
+      ]
+    },
+    "author_id": "1130781616274468864",
+    "conversation_id": "2109622170339164422",
+    "created_at": "2026-10-12T12:28:14.000Z",
+    "display_text_range": [
+      0,
+      20
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T13:28:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109622170339164422"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hUagr6Eqtg",
+          "end": 44,
+          "expanded_url": "https://x.com/SGR_nya/status/2109622170339164422/photo/1",
+          "media_key": "3_2109622159375323136",
+          "start": 21,
+          "url": "https://t.co/hUagr6Eqtg"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109622170339164422",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2109622159375323136"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "other",
+    "text": "第一天开新口岸就体验上了 我就感觉到快🤓 https://t.co/hUagr6Eqtg"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2109622159375323136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUbiLTvb0AAUeWB.jpg",
+        "width": 2560
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109622159375323136"
+          ]
+        },
+        "author_id": "1130781616274468864",
+        "conversation_id": "2109622170339164422",
+        "created_at": "2026-10-12T12:28:14.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T13:28:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109622170339164422"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hUagr6Eqtg",
+              "end": 44,
+              "expanded_url": "https://x.com/SGR_nya/status/2109622170339164422/photo/1",
+              "media_key": "3_2109622159375323136",
+              "start": 21,
+              "url": "https://t.co/hUagr6Eqtg"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109622170339164422",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109622159375323136"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "other",
+        "text": "第一天开新口岸就体验上了 我就感觉到快🤓 https://t.co/hUagr6Eqtg"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "小小猫咪@⠕ 小猫咪@⠗ 中猫咪@⠊ 大猫咪@ ⠓ 超大猫咪@ ⠎ 巨大猫咪@ ⠁ ultra猫咪@⠝（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2109622170339164422",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1762429259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63556,
+          "following_count": 2084,
+          "like_count": 55753,
+          "listed_count": 4,
+          "media_count": 469,
+          "tweet_count": 940
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

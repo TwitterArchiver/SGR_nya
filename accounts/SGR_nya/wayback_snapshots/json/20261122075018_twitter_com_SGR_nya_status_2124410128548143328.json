@@ -1,0 +1,123 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2124410128548143328",
+    "created_at": "2026-11-22T07:50:18.000Z",
+    "display_text_range": [
+      0,
+      160
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T08:50:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124410128548143328"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2124410128548143328",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "揭发黄仁勋的补充材料： \n1.开房费（包括随行人员夜餐、伙补）：9207万美元 \n2.机柜费：1133.62万美元 \n3.GPU费：5295.60万美元 \n4.装调费：525万美元 \n5.车船费：5841万美元 \n6.煤（发电1.5亿度）：660万美元\n7.数据中心冷却系统：1000万美元\n总计：23662.22万美元"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2124410128548143328",
+        "created_at": "2026-11-22T07:50:18.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T08:50:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124410128548143328"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124410128548143328",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "揭发黄仁勋的补充材料： \n1.开房费（包括随行人员夜餐、伙补）：9207万美元 \n2.机柜费：1133.62万美元 \n3.GPU费：5295.60万美元 \n4.装调费：525万美元 \n5.车船费：5841万美元 \n6.煤（发电1.5亿度）：660万美元\n7.数据中心冷却系统：1000万美元\n总计：23662.22万美元"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "赫克 VIII-卫星12-无限创造",
+        "most_recent_tweet_id": "2124410128548143328",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63537,
+          "following_count": 2082,
+          "like_count": 56199,
+          "listed_count": 4,
+          "media_count": 478,
+          "tweet_count": 960
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119422484193968128",
+        "3_2119422484223324160",
+        "3_2119422484135251968"
+      ]
+    },
+    "author_id": "1130781616274468864",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2119422491638808906",
+    "created_at": "2026-11-08T13:31:13.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-08T14:31:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119422491638808906"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/MzH35ueDMl",
+          "end": 76,
+          "expanded_url": "https://x.com/SGR_nya/status/2119422491638808906/photo/1",
+          "media_key": "3_2119422484193968128",
+          "start": 53,
+          "url": "https://t.co/MzH35ueDMl"
+        },
+        {
+          "display_url": "pic.x.com/MzH35ueDMl",
+          "end": 76,
+          "expanded_url": "https://x.com/SGR_nya/status/2119422491638808906/photo/1",
+          "media_key": "3_2119422484223324160",
+          "start": 53,
+          "url": "https://t.co/MzH35ueDMl"
+        },
+        {
+          "display_url": "pic.x.com/MzH35ueDMl",
+          "end": 76,
+          "expanded_url": "https://x.com/SGR_nya/status/2119422491638808906/photo/1",
+          "media_key": "3_2119422484135251968",
+          "start": 53,
+          "url": "https://t.co/MzH35ueDMl"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119422491638808906",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119422484193968128"
+      },
+      {
+        "media_key": "3_2119422484223324160"
+      },
+      {
+        "media_key": "3_2119422484135251968"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "《简直就我本入》\n（其实裙子的贴图是拿自己常穿那件提取的，但是竟然没找到只穿毛衣+这个裙子的自拍照xx） https://t.co/MzH35ueDMl"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 872,
+        "media_key": "3_2119422484193968128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmzhStbgAAnWmQ.jpg",
+        "width": 808
+      },
+      {
+        "height": 4032,
+        "media_key": "3_2119422484223324160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmzhS0bcAA3bPK.jpg",
+        "width": 3024
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2119422484135251968",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWmzhSfbkAAmtxH.jpg",
+        "width": 793
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119422484193968128",
+            "3_2119422484223324160",
+            "3_2119422484135251968"
+          ]
+        },
+        "author_id": "1130781616274468864",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2119422491638808906",
+        "created_at": "2026-11-08T13:31:13.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T14:31:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119422491638808906"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/MzH35ueDMl",
+              "end": 76,
+              "expanded_url": "https://x.com/SGR_nya/status/2119422491638808906/photo/1",
+              "media_key": "3_2119422484193968128",
+              "start": 53,
+              "url": "https://t.co/MzH35ueDMl"
+            },
+            {
+              "display_url": "pic.x.com/MzH35ueDMl",
+              "end": 76,
+              "expanded_url": "https://x.com/SGR_nya/status/2119422491638808906/photo/1",
+              "media_key": "3_2119422484223324160",
+              "start": 53,
+              "url": "https://t.co/MzH35ueDMl"
+            },
+            {
+              "display_url": "pic.x.com/MzH35ueDMl",
+              "end": 76,
+              "expanded_url": "https://x.com/SGR_nya/status/2119422491638808906/photo/1",
+              "media_key": "3_2119422484135251968",
+              "start": 53,
+              "url": "https://t.co/MzH35ueDMl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119422491638808906",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119422484193968128"
+          },
+          {
+            "media_key": "3_2119422484223324160"
+          },
+          {
+            "media_key": "3_2119422484135251968"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "《简直就我本入》\n（其实裙子的贴图是拿自己常穿那件提取的，但是竟然没找到只穿毛衣+这个裙子的自拍照xx） https://t.co/MzH35ueDMl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "赫克 VIII-卫星12-无限创造",
+        "most_recent_tweet_id": "2119422491638808906",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63566,
+          "following_count": 2083,
+          "like_count": 56107,
+          "listed_count": 4,
+          "media_count": 476,
+          "tweet_count": 951
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

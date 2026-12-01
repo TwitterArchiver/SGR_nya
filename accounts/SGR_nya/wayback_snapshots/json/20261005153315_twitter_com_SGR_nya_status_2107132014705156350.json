@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2107036298540433632",
+    "created_at": "2026-10-05T15:33:15.000Z",
+    "display_text_range": [
+      14,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-05T16:33:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107132014705156350"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1768949767076540416",
+          "start": 0,
+          "username": "nagase114514"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107132014705156350",
+    "in_reply_to_user_id": "1768949767076540416",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107131598131114111",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@nagase114514 家的呼唤"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2107036298540433632",
+        "created_at": "2026-10-05T15:33:15.000Z",
+        "display_text_range": [
+          14,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T16:33:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107132014705156350"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1768949767076540416",
+              "start": 0,
+              "username": "nagase114514"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107132014705156350",
+        "in_reply_to_user_id": "1768949767076540416",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107131598131114111",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@nagase114514 家的呼唤"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1768949767076540416",
+        "conversation_id": "2107036298540433632",
+        "created_at": "2026-10-05T15:31:36.000Z",
+        "display_text_range": [
+          9,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-05T16:31:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107131598131114111"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1130781616274468864",
+              "start": 0,
+              "username": "SGR_nya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107131598131114111",
+        "in_reply_to_user_id": "1130781616274468864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107036298540433632",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@SGR_nya 很荣幸住过这里"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "小小猫咪@⠕ 小猫咪@⠗ 中猫咪@⠊ 大猫咪@ ⠓ 超大猫咪@ ⠎ 巨大猫咪@ ⠁ ultra猫咪@⠝（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngDQbn"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.9）",
+        "most_recent_tweet_id": "2107132014705156350",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1762429259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63515,
+          "following_count": 2081,
+          "like_count": 55642,
+          "listed_count": 4,
+          "media_count": 470,
+          "tweet_count": 933
+        },
+        "url": "https://t.co/yQ32ngDQbn",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-16T10:37:54.000Z",
+        "description": "fps苦手｜鹰美｜vrc享受者｜170cm｜泛性恋｜ADHD｜头脑混乱｜不听歌会死｜非二元性别｜家里12只猫｜也许沾点白骑士｜有人说我是地雷？\nKei Nagase 也就是永濑莹\n还有一个名字是s0mbra\n我会努力不让大家失望的",
+        "id": "1768949767076540416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107131598131114111",
+        "name": "nagase🏳️‍🌈",
+        "pinned_tweet_id": "2101601643049717987",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1768949767076540416/1790064079",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105335514949976066/CS8h-p9S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43,
+          "following_count": 180,
+          "like_count": 569,
+          "listed_count": 0,
+          "media_count": 17,
+          "tweet_count": 208
+        },
+        "url": "",
+        "username": "nagase114514",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

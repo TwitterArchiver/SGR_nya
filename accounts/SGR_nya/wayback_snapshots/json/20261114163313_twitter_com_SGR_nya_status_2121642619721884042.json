@@ -1,0 +1,317 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2121194196442718704",
+    "created_at": "2026-11-14T16:33:13.000Z",
+    "display_text_range": [
+      9,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T17:33:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121642619721884042"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1538518815381897216",
+          "start": 0,
+          "username": "1zhiguo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121642619721884042",
+    "in_reply_to_user_id": "1538518815381897216",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121194196442718704",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@1zhiguo 我活到头了"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19666,
+        "height": 3838,
+        "media_key": "13_2121194013667811329",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121194013667811329/img/F3nznHZeWN3eY50Z.jpg",
+        "public_metrics": {
+          "view_count": 41615
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121194013667811329/vid/avc1/480x852/AvryqxrRgy-7GlYc.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121194013667811329/vid/avc1/320x568/7OzpDBb9Wggv7mdf.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121194013667811329/pl/8zWe0cn8kY7UsOMz.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121194013667811329/vid/avc1/2160x3838/Fu-rJChn7INBB_DL.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121194013667811329/vid/avc1/1080x1918/Vkwxg0UD4UJJqSAP.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121194013667811329/vid/avc1/720x1278/GC7ugmjSivkapI_x.mp4"
+          }
+        ],
+        "width": 2160
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2121194196442718704",
+        "created_at": "2026-11-14T16:33:13.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T17:33:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121642619721884042"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1538518815381897216",
+              "start": 0,
+              "username": "1zhiguo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121642619721884042",
+        "in_reply_to_user_id": "1538518815381897216",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121194196442718704",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@1zhiguo 我活到头了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121194013667811329"
+          ]
+        },
+        "author_id": "1538518815381897216",
+        "conversation_id": "2121194196442718704",
+        "created_at": "2026-11-13T10:51:20.000Z",
+        "display_text_range": [
+          0,
+          156
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T11:51:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121194196442718704"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "小狼单词 Little Wolf Vocabulary — multilingual vocabulary learning with rhythm, spaced repetition and a wolf companion.",
+              "display_url": "little-wolf-1zhiguo.web.app",
+              "end": 35,
+              "expanded_url": "https://little-wolf-1zhiguo.web.app/",
+              "start": 12,
+              "status": 200,
+              "title": "小狼单词 · Little Wolf Vocabulary",
+              "unwound_url": "https://little-wolf-1zhiguo.web.app/",
+              "url": "https://t.co/0531DlWnR3"
+            },
+            {
+              "display_url": "pic.x.com/j0VaEWf9cl",
+              "end": 180,
+              "expanded_url": "https://x.com/1zhiguo/status/2121194196442718704/video/1",
+              "media_key": "13_2121194013667811329",
+              "start": 157,
+              "url": "https://t.co/j0VaEWf9cl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121194196442718704",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121194013667811329"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "little-wolf-1zhiguo.web.app",
+                "end": 35,
+                "expanded_url": "https://little-wolf-1zhiguo.web.app/",
+                "start": 12,
+                "url": "https://t.co/yup2Cn3zQE"
+              }
+            ]
+          },
+          "text": "做了一个郊狼x背单词:\nhttps://t.co/yup2Cn3zQE\n\n- 音节和波形一致, 帮助你快速记忆\n- 相同语义的词使用同种波形, 拿下近义词\n- 答对有奖励, 答错也有奖励\n- 目前支持学英文/日文/中文\n\n以上都是一本正经胡说八道, 作为留子还是想说: 学习一个语言最快的方式还是扩充自己的词汇量\n\n会不会是学习最积极的一集呢~"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 651,
+          "impression_count": 97862,
+          "like_count": 1194,
+          "quote_count": 19,
+          "reply_count": 38,
+          "retweet_count": 111
+        },
+        "reply_settings": "everyone",
+        "text": "做了一个郊狼x背单词:\nhttps://t.co/0531DlWnR3\n\n- 音节和波形一致, 帮助你快速记忆\n- 相同语义的词使用同种波形, 拿下近义词\n- 答对有奖励, 答错也有奖励\n- 目前支持学英文/日文/中文\n\n以上都是一本正经胡说八道, 作为留子还是想说: 学习一个语言最快的方式还是扩充自己的词汇量 https://t.co/j0VaEWf9cl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "赫克 VIII-卫星12-无限创造",
+        "most_recent_tweet_id": "2121642619721884042",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117288232341909504/xwkxmb9N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63592,
+          "following_count": 2084,
+          "like_count": 56034,
+          "listed_count": 4,
+          "media_count": 477,
+          "tweet_count": 958
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-06-19T13:52:05.000Z",
+        "description": "m/❤️ cos&女装&绳/170&61/北美cs读博ing/🌈宅系小南梁/US&上海/🍬无糖不锁不后/🌟优雅&反差\n✨谢谢你发现了我不为人知的一面✨",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "dglab-x-game.web.app",
+                "end": 23,
+                "expanded_url": "https://dglab-x-game.web.app/",
+                "start": 0,
+                "url": "https://t.co/dkjmM9T9lA"
+              }
+            ]
+          }
+        },
+        "id": "1538518815381897216",
+        "is_identity_verified": false,
+        "location": "Shanghai",
+        "most_recent_tweet_id": "2121517628112118186",
+        "name": "一只果",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1538518815381897216/1790522399",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1675702182023409664/6tGMFI8N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21674,
+          "following_count": 528,
+          "like_count": 1197,
+          "listed_count": 81,
+          "media_count": 75,
+          "tweet_count": 369
+        },
+        "url": "https://t.co/dkjmM9T9lA",
+        "username": "1zhiguo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

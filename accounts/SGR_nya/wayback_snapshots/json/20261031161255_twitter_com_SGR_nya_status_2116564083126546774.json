@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2116444490030526830",
+    "created_at": "2026-10-31T16:12:55.000Z",
+    "display_text_range": [
+      17,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T17:12:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116564083126546774"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "347656321",
+          "start": 0,
+          "username": "xianyuxiaoxiami"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116564083126546774",
+    "in_reply_to_user_id": "347656321",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116444490030526830",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xianyuxiaoxiami 一到冬天就自动开始抑郁_(´ཀ`」 ∠)_南方人没打过条件这么差的仗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2116444490030526830",
+        "created_at": "2026-10-31T16:12:55.000Z",
+        "display_text_range": [
+          17,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T17:12:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116564083126546774"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "347656321",
+              "start": 0,
+              "username": "xianyuxiaoxiami"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116564083126546774",
+        "in_reply_to_user_id": "347656321",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116444490030526830",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xianyuxiaoxiami 一到冬天就自动开始抑郁_(´ཀ`」 ∠)_南方人没打过条件这么差的仗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "347656321",
+        "conversation_id": "2116444490030526830",
+        "created_at": "2026-10-31T08:17:42.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T09:17:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116444490030526830"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116444490030526830",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 18202,
+          "like_count": 81,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "日本真的有必要用东9区吗？\n\n才下午4点，天就已经黑了！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2116564083126546774",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63592,
+          "following_count": 2080,
+          "like_count": 56006,
+          "listed_count": 4,
+          "media_count": 472,
+          "tweet_count": 969
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2011-08-03T04:15:18.000Z",
+        "description": "一个爱分享的人。长期居住日本🗾偶尔回国。\n兴趣广泛，话题随机，想到什么聊什么。",
+        "id": "347656321",
+        "is_identity_verified": true,
+        "location": "Japan",
+        "most_recent_tweet_id": "2116552948969070953",
+        "name": "闲鱼小虾米",
+        "pinned_tweet_id": "2116444490030526830",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/347656321/1771164596",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2054202488212037633/9OfqKrxO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5981,
+          "following_count": 2054,
+          "like_count": 4209,
+          "listed_count": 22,
+          "media_count": 703,
+          "tweet_count": 7421
+        },
+        "url": "",
+        "username": "xianyuxiaoxiami",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

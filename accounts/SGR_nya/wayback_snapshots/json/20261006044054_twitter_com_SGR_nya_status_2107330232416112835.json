@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2107036298540433632",
+    "created_at": "2026-10-06T04:40:54.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T05:40:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107330232416112835"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1461728708935385088",
+          "start": 0,
+          "username": "Qbb7680"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107330232416112835",
+    "in_reply_to_user_id": "1461728708935385088",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107328933444415812",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Qbb7680 现在在"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2107036298540433632",
+        "created_at": "2026-10-06T04:40:54.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T05:40:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107330232416112835"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1461728708935385088",
+              "start": 0,
+              "username": "Qbb7680"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107330232416112835",
+        "in_reply_to_user_id": "1461728708935385088",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107328933444415812",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Qbb7680 现在在"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1461728708935385088",
+        "conversation_id": "2107036298540433632",
+        "created_at": "2026-10-06T04:35:44.000Z",
+        "display_text_range": [
+          9,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T05:35:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107328933444415812"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1130781616274468864",
+              "start": 0,
+              "username": "SGR_nya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107328933444415812",
+        "in_reply_to_user_id": "1130781616274468864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 17,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107036298540433632",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@SGR_nya 时雨在上海嘛？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "小小猫咪@⠕ 小猫咪@⠗ 中猫咪@⠊ 大猫咪@ ⠓ 超大猫咪@ ⠎ 巨大猫咪@ ⠁ ultra猫咪@⠝（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2107330232416112835",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1762429259",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63516,
+          "following_count": 2081,
+          "like_count": 55647,
+          "listed_count": 4,
+          "media_count": 468,
+          "tweet_count": 933
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-11-19T16:11:06.000Z",
+        "description": "poly, pan, the Red, the Wandering, the Northwind/这不是你的错，也不是我们的问题，但是我们需要一些关于小猫的问题/给荒诞留一个位置，然后去吃一顿有黑胡椒、芝士和蜂蜜的水果火腿/不要再守着一个马桶度过余生/🥰喵粒子柚子代糖水水tedharuhi",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "maj-wind.qbb.moe",
+                "end": 23,
+                "expanded_url": "http://maj-wind.qbb.moe",
+                "start": 0,
+                "url": "https://t.co/ooAlNHeUoN"
+              }
+            ]
+          }
+        },
+        "id": "1461728708935385088",
+        "is_identity_verified": false,
+        "location": "休息日欢迎请我打日麻",
+        "most_recent_tweet_id": "2107328933444415812",
+        "name": "是气波波nya～",
+        "pinned_tweet_id": "2075846918308254166",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1461728708935385088/1707993182",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997841678657597440/MtDkFV17_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15660,
+          "following_count": 1242,
+          "like_count": 123726,
+          "listed_count": 40,
+          "media_count": 1298,
+          "tweet_count": 8629
+        },
+        "url": "https://t.co/ooAlNHeUoN",
+        "username": "Qbb7680",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

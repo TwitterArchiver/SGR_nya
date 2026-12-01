@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1130781616274468864",
+    "conversation_id": "2113548911852101927",
+    "created_at": "2026-10-23T11:41:25.000Z",
+    "display_text_range": [
+      9,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T12:41:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113596653416673604"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "875338847336321025",
+          "start": 0,
+          "username": "wzmwzmm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113596653416673604",
+    "in_reply_to_user_id": "875338847336321025",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113596489360359778",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@wzmwzmm 我屏幕折痕好明显啊我截图给你看"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1130781616274468864",
+        "conversation_id": "2113548911852101927",
+        "created_at": "2026-10-23T11:41:25.000Z",
+        "display_text_range": [
+          9,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:41:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113596653416673604"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "875338847336321025",
+              "start": 0,
+              "username": "wzmwzmm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113596653416673604",
+        "in_reply_to_user_id": "875338847336321025",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113596489360359778",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@wzmwzmm 我屏幕折痕好明显啊我截图给你看"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "875338847336321025",
+        "conversation_id": "2113548911852101927",
+        "created_at": "2026-10-23T11:40:46.000Z",
+        "display_text_range": [
+          9,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:40:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113596489360359778"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1130781616274468864",
+              "start": 0,
+              "username": "SGR_nya"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113596489360359778",
+        "in_reply_to_user_id": "1130781616274468864",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113548911852101927",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@SGR_nya 我屏幕坏了截图给你看"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2019-05-21T10:25:21.000Z",
+        "description": "⠑⠇⠑⠉⠞⠗⠊⠉⠂ ⠙ ⠝ ⠞⠳⠡\n（评论区机器人太多，密接模式启用中，非常抱歉！）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+AWyUpotng-U3M…",
+                "end": 23,
+                "expanded_url": "https://telegram.me/+AWyUpotng-U3MWY1",
+                "start": 0,
+                "url": "https://t.co/yQ32ngEo0V"
+              }
+            ]
+          }
+        },
+        "id": "1130781616274468864",
+        "is_identity_verified": false,
+        "location": "1DQ1-A（-0.4）",
+        "most_recent_tweet_id": "2113596653416673604",
+        "name": "希古列",
+        "pinned_tweet_id": "2076315631620882926",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1130781616274468864/1792078700",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079910973276852224/5WhOQVRi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 63579,
+          "following_count": 2079,
+          "like_count": 55939,
+          "listed_count": 4,
+          "media_count": 471,
+          "tweet_count": 956
+        },
+        "url": "https://t.co/yQ32ngEo0V",
+        "username": "SGR_nya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2017-06-15T13:06:59.000Z",
+        "description": "#nsfw  \n我活着玩的而已，别压力我。社交能力为0谁拉我玩我就喜欢谁。\n雌性男孩子 想要很多人来扩列 欢迎找我玩，不说话只是社恐自闭。\n攻击性高只是底层保护逻辑触发了没有什么恶意sry\n对象： @kami200110",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 5,
+                "start": 0,
+                "tag": "nsfw"
+              }
+            ],
+            "mentions": [
+              {
+                "end": 110,
+                "start": 99,
+                "username": "kami200110"
+              }
+            ]
+          }
+        },
+        "id": "875338847336321025",
+        "is_identity_verified": false,
+        "location": "麦当劳",
+        "most_recent_tweet_id": "2113596489360359778",
+        "name": "梓敏",
+        "pinned_tweet_id": "2055886927895941229",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/875338847336321025/1770498450",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091609899935715328/vaYwvjZE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5545,
+          "following_count": 2793,
+          "like_count": 27906,
+          "listed_count": 12,
+          "media_count": 399,
+          "tweet_count": 5943
+        },
+        "url": "",
+        "username": "wzmwzmm",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
